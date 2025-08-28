@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"
+        <title>Enhanced Form</title>
+        <style>
+         body   {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+         }
+
+               
+
+        header, section, footer {
+            background:white;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 1);
+
+        }   
+        h1, h2, h3 {
+            color: 333;
+            margin-bottom: 15px;
+
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+
+        }
+        th{
+            background-color: #f2f2f2;
+        }
+        form {
+             margin-top: 20px;
+            
+        }
+        fieldset {
+            border: 2px solid #ddd;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+
+        .required::after {
+            content: " *";
+            color: red;
+
+        }
+        img, video {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        </style>
+
+    </head>
+    <body>
+        <header>
+            <h1> Wellcome to My Enhanced Web Page</h1>
+
+        </header>
+        <section>
+            <h2>Programming Language List</h2>
+            <ul>
+                <li>Javascript</li>
+                <li>c++</li>
+                <li>python</li>
+                <li>html</li>
+            </ul>
+        </section>
+        <section>
+            <h2>course schedule</h2>
+            <table>
+                <thread>
+                    <tr>
+                        <th>Day</th>
+                        <th>Time</th>
+                        <th>Course</th>
+                        <th>Instructor</th>
+                    </tr>
+                </thread>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>9:00 AM</td>
+                        <td>Web Development</td>
+                        <td>Dr. Dawit</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>2:00 PM</td>
+                        <td>Database Systems</td>
+                        <td>prof. Kaleb</td>
+
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>11:AM</td>
+                        <td>Networking</td>
+                        <td>Dr. Tilahun</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+        <section>
+            <h2>Media Examples</h2>
+            <img src="https://via.Placeholder.com/400x200" alt="Placeholder Image" width="400" height="200">
+        
+            <br>
+            <audio controls>
+                <source src="#" type="audio/mpeg">
+
+            </audio>
+        </section>
+
+        <section>
+            <h2>Registration Form</h2>
+            <form id="RegistratioForm">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="fullname" class="required">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="
+                    Enter your full name" autocomplete="name" minlength="2">
+                
+                <label for="email" class="required">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="example@gmail.com"
+                autocomplete="email">
+
+                <label for="phone">phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="123-456-789" autocomplete="tel">
+                
+                <label for="dob" class="required">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required autocomplete="bday-day">
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Details</legend>
+
+                    <label for="username" class="required">username:</label>
+                    <input type="text" id="username" name="username" autocomplete="username"
+                    minlength="5">
+
+                    <label for="password" class="required">password</label>
+                    <input type="password" id="password" name="password" required placeholder="create a strong password"
+                    autocomplete="new password">
+
+                    <label for="confirm password" class="required">Confirm password</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required placeholder="
+                    confirm your password" autocomplete="new-password">
+
+                </fieldset>
+                <button type="submit">Register</button>
+                <button type="reset">Clear Form</button>
+            </form>
+        </section>
+        <footer>
+            <p>&copy 2025 All Rights Reserved</p>
+        </footer>
+
+    </body>
+</html>
